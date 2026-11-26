@@ -23,8 +23,10 @@
 <a href="https://github.com/OneBusAway/maglev/pull/2082"><img src="https://img.shields.io/badge/%232082-Timestamp%20fix-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #2082: Timestamp fix" /></a>
 <a href="https://github.com/OneBusAway/maglev/pull/2108"><img src="https://img.shields.io/badge/%232108-Empty%20arrays-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #2108: Empty arrays" /></a>
 <a href="https://github.com/OneBusAway/maglev/pull/2090"><img src="https://img.shields.io/badge/%232090-CORS%20header-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #2090: CORS header" /></a>
+<a href="https://github.com/OneBusAway/maglev/pull/1927"><img src="https://img.shields.io/badge/%231927-Route%20alerts-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #1927: Route alerts" /></a>
+<a href="https://github.com/OneBusAway/maglev/pull/2216"><img src="https://img.shields.io/badge/%232216-GTFS--Flex%20fix-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #2216: GTFS-Flex fix" /></a>
 
-<sub>12 PRs merged · <a href="https://github.com/OneBusAway/maglev/pulls?q=is%3Apr+author%3ATheCodeHeist-Coder+is%3Amerged">see all →</a></sub>
+<sub>14 PRs merged · <a href="https://github.com/OneBusAway/maglev/pulls?q=is%3Apr+author%3ATheCodeHeist-Coder+is%3Amerged">see all →</a></sub>
 
 ### Reach out to me
 
