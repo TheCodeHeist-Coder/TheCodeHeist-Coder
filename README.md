@@ -28,6 +28,13 @@
 
 <sub>14 PRs merged · <a href="https://github.com/OneBusAway/maglev/pulls?q=is%3Apr+author%3ATheCodeHeist-Coder+is%3Amerged">see all →</a></sub>
 
+<img src="https://avatars.githubusercontent.com/u/1428806?v=4" width="22" align="center" /> &nbsp;**[OneBusAway Watchdog](https://github.com/OneBusAway/watchdog)** · Go service that monitors OBA servers with Prometheus metrics
+
+<a href="https://github.com/OneBusAway/watchdog/pull/431"><img src="https://img.shields.io/badge/%23431-Sentry%20reporting%20fix-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #431: Sentry reporting fix" /></a>
+<a href="https://github.com/OneBusAway/watchdog/pull/432"><img src="https://img.shields.io/badge/%23432-Report%20tests-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #432: Report tests" /></a>
+
+<sub>2 PRs merged · <a href="https://github.com/OneBusAway/watchdog/pulls?q=is%3Apr+author%3ATheCodeHeist-Coder+is%3Amerged">see all →</a></sub>
+
 ### Reach out to me
 
 <p align="left">
