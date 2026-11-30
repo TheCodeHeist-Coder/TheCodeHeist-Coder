@@ -25,8 +25,9 @@
 <a href="https://github.com/OneBusAway/maglev/pull/2090"><img src="https://img.shields.io/badge/%232090-CORS%20header-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #2090: CORS header" /></a>
 <a href="https://github.com/OneBusAway/maglev/pull/1927"><img src="https://img.shields.io/badge/%231927-Route%20alerts-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #1927: Route alerts" /></a>
 <a href="https://github.com/OneBusAway/maglev/pull/2216"><img src="https://img.shields.io/badge/%232216-GTFS--Flex%20fix-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #2216: GTFS-Flex fix" /></a>
+<a href="https://github.com/OneBusAway/maglev/pull/2211"><img src="https://img.shields.io/badge/%232211-Stale%20vehicle%20cleanup-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #2211: Stale vehicle cleanup" /></a>
 
-<sub>14 PRs merged · <a href="https://github.com/OneBusAway/maglev/pulls?q=is%3Apr+author%3ATheCodeHeist-Coder+is%3Amerged">see all →</a></sub>
+<sub>15 PRs merged · <a href="https://github.com/OneBusAway/maglev/pulls?q=is%3Apr+author%3ATheCodeHeist-Coder+is%3Amerged">see all →</a></sub>
 
 <img src="https://avatars.githubusercontent.com/u/1428806?v=4" width="22" align="center" /> &nbsp;**[OneBusAway Watchdog](https://github.com/OneBusAway/watchdog)** · Go service that monitors OBA servers with Prometheus metrics
 
