@@ -34,8 +34,9 @@
 <a href="https://github.com/OneBusAway/watchdog/pull/432"><img src="https://img.shields.io/badge/%23432-Report%20tests-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #432: Report tests" /></a>
 <a href="https://github.com/OneBusAway/watchdog/pull/460"><img src="https://img.shields.io/badge/%23460-API%20key%20sanitization-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #460: API key sanitization" /></a>
 <a href="https://github.com/OneBusAway/watchdog/pull/465"><img src="https://img.shields.io/badge/%23465-Order--independent%20tests-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #465: Order-independent tests" /></a>
+<a href="https://github.com/OneBusAway/watchdog/pull/488"><img src="https://img.shields.io/badge/%23488-Repeat--safe%20freshness%20test-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #488: Repeat-safe freshness test" /></a>
 
-<sub>4 PRs merged · <a href="https://github.com/OneBusAway/watchdog/pulls?q=is%3Apr+author%3ATheCodeHeist-Coder+is%3Amerged">see all →</a></sub>
+<sub>5 PRs merged · <a href="https://github.com/OneBusAway/watchdog/pulls?q=is%3Apr+author%3ATheCodeHeist-Coder+is%3Amerged">see all →</a></sub>
 
 ### Reach out to me
 
