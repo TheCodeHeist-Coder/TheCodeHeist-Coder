@@ -27,8 +27,12 @@
 <a href="https://github.com/OneBusAway/maglev/pull/2216"><img src="https://img.shields.io/badge/%232216-GTFS--Flex%20fix-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #2216: GTFS-Flex fix" /></a>
 <a href="https://github.com/OneBusAway/maglev/pull/2211"><img src="https://img.shields.io/badge/%232211-Stale%20vehicle%20cleanup-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #2211: Stale vehicle cleanup" /></a>
 <a href="https://github.com/OneBusAway/maglev/pull/2282"><img src="https://img.shields.io/badge/%232282-Stop%20code%20lookup-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #2282: Stop code lookup" /></a>
+<a href="https://github.com/OneBusAway/maglev/pull/2272"><img src="https://img.shields.io/badge/%232272-Stop%20direction-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #2272: Stop direction" /></a>
+<a href="https://github.com/OneBusAway/maglev/pull/2240"><img src="https://img.shields.io/badge/%232240-Auth%20header%20validation-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #2240: Auth header validation" /></a>
+<a href="https://github.com/OneBusAway/maglev/pull/2186"><img src="https://img.shields.io/badge/%232186-Panic%20recovery-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #2186: Panic recovery" /></a>
+<a href="https://github.com/OneBusAway/maglev/pull/2204"><img src="https://img.shields.io/badge/%232204-Docs%20cleanup-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #2204: Docs cleanup" /></a>
 
-<sub>16 PRs merged · <a href="https://github.com/OneBusAway/maglev/pulls?q=is%3Apr+author%3ATheCodeHeist-Coder+is%3Amerged">see all →</a></sub>
+<sub>20 PRs merged · <a href="https://github.com/OneBusAway/maglev/pulls?q=is%3Apr+author%3ATheCodeHeist-Coder+is%3Amerged">see all →</a></sub>
 
 <img src="https://avatars.githubusercontent.com/u/1428806?v=4" width="22" align="center" /> &nbsp;**[OneBusAway Watchdog](https://github.com/OneBusAway/watchdog)** · Go service that monitors OBA servers with Prometheus metrics
 
@@ -38,8 +42,9 @@
 <a href="https://github.com/OneBusAway/watchdog/pull/465"><img src="https://img.shields.io/badge/%23465-Order--independent%20tests-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #465: Order-independent tests" /></a>
 <a href="https://github.com/OneBusAway/watchdog/pull/488"><img src="https://img.shields.io/badge/%23488-Repeat--safe%20freshness%20test-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #488: Repeat-safe freshness test" /></a>
 <a href="https://github.com/OneBusAway/watchdog/pull/577"><img src="https://img.shields.io/badge/%23577-Bundle%20expiry%20alert%20fix-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #577: Bundle expiry alert fix" /></a>
+<a href="https://github.com/OneBusAway/watchdog/pull/621"><img src="https://img.shields.io/badge/%23621-Grafana%20panel%20fix-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #621: Grafana panel fix" /></a>
 
-<sub>6 PRs merged · <a href="https://github.com/OneBusAway/watchdog/pulls?q=is%3Apr+author%3ATheCodeHeist-Coder+is%3Amerged">see all →</a></sub>
+<sub>7 PRs merged · <a href="https://github.com/OneBusAway/watchdog/pulls?q=is%3Apr+author%3ATheCodeHeist-Coder+is%3Amerged">see all →</a></sub>
 
 ### Reach out to me
 
