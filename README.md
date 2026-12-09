@@ -31,8 +31,10 @@
 <a href="https://github.com/OneBusAway/maglev/pull/2240"><img src="https://img.shields.io/badge/%232240-Auth%20header%20validation-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #2240: Auth header validation" /></a>
 <a href="https://github.com/OneBusAway/maglev/pull/2186"><img src="https://img.shields.io/badge/%232186-Panic%20recovery-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #2186: Panic recovery" /></a>
 <a href="https://github.com/OneBusAway/maglev/pull/2204"><img src="https://img.shields.io/badge/%232204-Docs%20cleanup-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #2204: Docs cleanup" /></a>
+<a href="https://github.com/OneBusAway/maglev/pull/2363"><img src="https://img.shields.io/badge/%232363-Pair%20warning%20cleanup-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #2363: Pair warning cleanup" /></a>
+<a href="https://github.com/OneBusAway/maglev/pull/2351"><img src="https://img.shields.io/badge/%232351-Situation%20directionId-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #2351: Situation directionId" /></a>
 
-<sub>20 PRs merged · <a href="https://github.com/OneBusAway/maglev/pulls?q=is%3Apr+author%3ATheCodeHeist-Coder+is%3Amerged">see all →</a></sub>
+<sub>22 PRs merged · <a href="https://github.com/OneBusAway/maglev/pulls?q=is%3Apr+author%3ATheCodeHeist-Coder+is%3Amerged">see all →</a></sub>
 
 <img src="https://avatars.githubusercontent.com/u/1428806?v=4" width="22" align="center" /> &nbsp;**[OneBusAway Watchdog](https://github.com/OneBusAway/watchdog)** · Go service that monitors OBA servers with Prometheus metrics
 
