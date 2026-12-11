@@ -1,6 +1,6 @@
 ### Hi, I'm Rajkumar 👋
 
-**Full Stack Developer | Devops 🐳 | Kubernetes ☸️ | Go Developer** · 📄 [**Resume**](https://github.com/TheCodeHeist-Coder/TheCodeHeist-Coder/blob/main/Rajkumar-Resume.pdf)
+**Software Developer | Open Source | Building Spidder 🕷** · 📄 [**Resume**](https://github.com/TheCodeHeist-Coder/TheCodeHeist-Coder/blob/main/Rajkumar-Resume.pdf)
 
 ### 💼 Experience
 
