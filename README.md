@@ -48,6 +48,12 @@
 
 <sub>7 PRs merged · <a href="https://github.com/OneBusAway/watchdog/pulls?q=is%3Apr+author%3ATheCodeHeist-Coder+is%3Amerged">see all →</a></sub>
 
+<img src="https://avatars.githubusercontent.com/u/49998002?v=4" width="22" align="center" /> &nbsp;**[OpenTelemetry Collector Contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib)** · CNCF observability pipeline for metrics, logs and traces
+
+<a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53734"><img src="https://img.shields.io/badge/%2353734-Podman%20SSH%20agent%20leak%20fix-8957e5?style=flat-square&logo=github&logoColor=white" alt="PR #53734: Podman SSH agent leak fix" /></a>
+
+<sub>1 PR merged · <a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pulls?q=is%3Apr+author%3ATheCodeHeist-Coder+is%3Amerged">see all →</a></sub>
+
 ### Reach out to me
 
 <p align="left">
