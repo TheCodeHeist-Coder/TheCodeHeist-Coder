@@ -11,7 +11,7 @@
   <a href="mailto:thecodeheist01@gmail.com" title="Email"><img src="assets/icon-email.svg" width="44" height="44" alt="Email" title="Email" /></a>
 </p>
 
-I work directly with restaurant owners, build what they need and run it in production. I'm a CSE student at KNIT Sultanpur, graduating in 2028, and **open to forward deployed and backend internships**. [**Read my resume**](https://github.com/TheCodeHeist-Coder/TheCodeHeist-Coder/blob/main/Rajkumar-Resume.pdf)
+I work directly with restaurant owners, build what they need and run it in production. I'm a CSE student, graduating in 2028, and **open to forward deployed and backend internships**. [**Read my resume**](https://github.com/TheCodeHeist-Coder/TheCodeHeist-Coder/blob/main/Rajkumar-Resume.pdf)
 
 ### Building
 
