@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Rajkumar, Forward Deployed and Backend Engineer. Project lead of OrderSetu, used by about 30 restaurants. 33 merged pull requests. Founder of spidder." />
+  <img src="assets/hero.svg" width="100%" alt="Rajkumar, Forward Deployed and Backend Engineer. Project lead of OrderSetu, used by about 30 restaurants. 30+ merged pull requests. Founder of spidder." />
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@ I work directly with restaurant owners, build what they need and run it in produ
 
 ### Open source
 
-33 merged pull requests across four Go projects.
+30+ merged pull requests across four Go projects.
 
 <p align="center">
   <a href="https://github.com/OneBusAway/maglev/pulls?q=is%3Apr+author%3ATheCodeHeist-Coder+is%3Amerged"><img src="assets/oss-maglev.svg" width="48.5%" alt="OneBusAway maglev, 24 merged pull requests" /></a>
