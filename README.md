@@ -27,7 +27,7 @@ I work directly with restaurant owners, build what they need and run it in produ
 30+ merged pull requests across four Go projects.
 
 <p align="center">
-  <a href="https://github.com/OneBusAway/maglev/pulls?q=is%3Apr+author%3ATheCodeHeist-Coder+is%3Amerged"><img src="assets/oss-maglev.svg" width="48.5%" alt="OneBusAway maglev, 24 merged pull requests" /></a>
+  <a href="https://github.com/OneBusAway/maglev/pulls?q=is%3Apr+author%3ATheCodeHeist-Coder+is%3Amerged"><img src="assets/oss-maglev.svg" width="48.5%" alt="OneBusAway maglev, 25 merged pull requests" /></a>
   <a href="https://github.com/OneBusAway/watchdog/pulls?q=is%3Apr+author%3ATheCodeHeist-Coder+is%3Amerged"><img src="assets/oss-watchdog.svg" width="48.5%" alt="OneBusAway watchdog, 7 merged pull requests" /></a>
   <a href="https://github.com/OneBusAway/go-gtfs/pull/73"><img src="assets/oss-gtfs.svg" width="48.5%" alt="OneBusAway go-gtfs, 1 merged pull request" /></a>
   <a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/53734"><img src="assets/oss-otel.svg" width="48.5%" alt="OpenTelemetry collector-contrib, 1 merged pull request" /></a>
